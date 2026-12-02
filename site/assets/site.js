@@ -184,3 +184,27 @@
 
   sync(); renderShortlist();
 })();
+
+// ---- v4: engagement-season band (1 Dec to end of Feb) and the 3D hero
+(function () {
+  var now = new Date(), m = now.getMonth();
+  if (m === 11 || m === 0 || m === 1) document.querySelectorAll('[data-season]').forEach(function (b) { b.hidden = false; });
+
+  var stage = document.querySelector('[data-hero3d]');
+  if (!stage) return;
+  var fine = window.matchMedia && window.matchMedia('(min-width: 900px) and (pointer: fine)').matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if (!fine || saveData) return;
+  var gl = null; try { var cv = document.createElement('canvas'); gl = cv.getContext('webgl2') || cv.getContext('webgl'); } catch (e) {}
+  if (!gl) return;
+  var go = function () {
+    import(new URL(stage.getAttribute('data-src'), location.href).href)
+      .then(function (mod) { return mod.mount(stage, new URL(stage.getAttribute('data-terrain'), location.href).href); })
+      .then(function () {
+        stage.classList.add('live');
+        var hint = document.querySelector('[data-hero3d-hint]'); if (hint) hint.hidden = false;
+      })
+      .catch(function () { /* the drawn Downs stay */ });
+  };
+  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 1500 }); else setTimeout(go, 600);
+})();
