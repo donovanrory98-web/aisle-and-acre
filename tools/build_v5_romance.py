@@ -201,7 +201,7 @@ if promise_old:
     h = h[:promise_old.start()] + promise + h[promise_old.end():]
 # quieter section heads: no eyebrow labels on the homepage
 h = re.sub(r'<div class="sec-head"><div><p class="eyebrow">[^<]*</p>(<h2>.*?</h2>)</div>', r'<div class="sec-head">\1', h)
-h = h.replace("<title>Sussex Wedding Venues, Checked at the Source | Aisle &amp; Acre</title>", "<title>Sussex Wedding Venues: Barns, Country Houses, Castles &amp; Vineyards | Aisle &amp; Acre</title>")
+h = h.replace("<title>Sussex Wedding Venues, Checked at the Source | Aisle &amp; Acre</title>", "<title>Sussex Wedding Venues: Barns, Castles &amp; Vineyards | Aisle &amp; Acre</title>")
 wr("index.html", h)
 
 # ---------- about: photograph credits ----------
