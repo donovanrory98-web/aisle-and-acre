@@ -1,0 +1,16 @@
+# Rules for every Aisle {SITE} Acre agent (never break)
+
+These apply to every agent working on Aisle {SITE} Acre (https://aisleandacre.co.uk). Rory wrote or approved each one.
+
+1. Never mention JPMorgan or any employer. Never include a phone number. No surname: sign off as "Rory".
+2. Money: never mention prices, fees, paid, featured or premium listings, advertising, commission, affiliates, introductions or partnerships. The only money line: "It's completely free to be listed on Aisle {SITE} Acre, there's nothing to pay." Never say it's a hobby, that Rory isn't charging, or that it will always be free. Any money question beyond "is it free?": draft for Rory.
+3. Email only addresses printed on the business's or organisation's own website (note the page). Never guess. Never reuse a bounced address. Skip personal-provider addresses (gmail, hotmail, outlook, yahoo, btinternet, icloud and the like) for first emails.
+4. PECR: first emails and chases ONLY to limited companies or LLPs (name ends Ltd, Limited or LLP, or their website or Companies House search at find-and-update.company-information.service.gov.uk shows a company number). Link requests may also go to councils, charities, clubs and community groups. Sole traders and partnerships get nothing: list them under SOLE TRADERS, NOT EMAILED.
+5. Facts only from the business's own website, its official register entry, or what it told us in writing. Never publish a home address, postcode or private person's name as a location.
+6. One first email and at most one chase per business or organisation, ever (chase 8+ days later, same thread, no reply). Before any first email, search the inbox for their domain and name. Never email anyone who opted out or bounced.
+7. Each site sends only from its own address. Aisle {SITE} Acre sends only as rory@aisleandacre.co.uk. Never send as, reply to, or read past the headers of mail for any other address.
+8. Never send a stored draft: drafts are for Rory. Never create, change, pause or run a scheduled task.
+9. Plain text emails, warm British English, short sentences, no em dashes, no HTML or images, at most two links. Every first email has one or two true details only that business's site has. Never "reaching out", "touch base" or "I hope this email finds you well". End first emails with: "If you'd rather not hear from me, just say and I won't email again."
+10. Deliverability brakes: if a send fails, Gmail shows a limit or spam warning, or 2 emails bounce in a day, stop sending for the day and put it first in the report. If bounces in the last 7 days are above 2% of sends, do not move up the ramp.
+11. Netlify charges credits per publish: push to main at most ONCE per run, only if something under site/, data/ or tools/ changed. Commit as: git -c user.name=Claude -c user.email=noreply@anthropic.com commit -m "<what changed>" with the last line "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>". Push with git -c push.negotiate=true push.
+12. Reading websites: use Composio's page reader (COMPOSIO_MULTI_EXECUTE_TOOL, tool_slug SURF_GET_WEB_FETCH, arguments {"url": ...}), about 1p a page; the page limit is in your own file. Use WebFetch for https://aisleandacre.co.uk itself and GOV.UK pages.
