@@ -4,8 +4,10 @@ That inbox also holds the other sites' mail. Only touch mail sent to or from ror
 Old threads that started from aisleandacre@gmail.com stay there: reply and chase in that thread from that account (Composio account id gmail_toned-neer). Check both inboxes every run.
 
 ## Daily sending ramp (first emails plus chases, for this desk; replies to people who wrote to us don't count)
-- Mon 14 to Sun 20 Dec 2026: 12 a day.
+Rory, 13 Dec 2026: "go for a little bit more than 12 a day ... because you're national, I don't want to see low numbers ... we should easily be able to find lots of new places."
+- Mon 14 to Sun 20 Dec 2026: 20 a day.
 - Mon 21 Dec 2026 to Sun 3 Jan 2027: send nothing new (inbox and replies only).
-- 4 to 10 Jan 2027: 25 a day. 11 to 17 Jan: 40 a day. 18 to 24 Jan: 50 a day. From 25 Jan: 60 a day, and never more until Rory says so.
-- Hold at the current step (don't move up) if bounces over the last 7 days are above 2% or any spam or limit warning appeared. Send one at a time, never more than 10 in a burst. Spread the day's sends across the run.
-- Aim to hit the day's number: if one lead source runs dry, move to the next. Running out of national leads is not a reason to send fewer.
+- 4 to 10 Jan 2027: 30 a day. 11 to 17 Jan: 45 a day. 18 to 24 Jan: 60 a day. From 25 Jan: 75 a day, and never more until Rory says so.
+- FLOOR: send at least 80% of the day's number. The whole UK is in scope, so running short means widening the search (next county, next register, next lead source in ops/DESK.md), not stopping. If you still end below 80%, say exactly why first in the report.
+- Work fast: find leads in batches (a whole county or register page at a time), check Ltd status for the batch, then write and send. Don't spend the page budget on one business.
+- Hold at the current step (don't move up) if bounces over the last 7 days are above 2% or any spam or limit warning appeared. Send one at a time, never more than 10 in a burst.

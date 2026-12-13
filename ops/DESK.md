@@ -27,4 +27,4 @@ Targets anywhere in the UK: wedding suppliers with a "venues we love" or resourc
 ## Step 4: site and report
 Venue photos a venue says we can use: save as site/assets/img/<slug>-photo.jpg and list for Rory; don't change page artwork. Removal or "no longer host weddings": list for Rory. Run python3 tools/build_open_days.py and python3 tools/check_site.py (0 errors); commit and push once if anything changed (rule 11).
 Report: ONE email from rory@aisleandacre.co.uk to aisleandacre@gmail.com, subject "[Aisle & Acre desk] [today]", plain text, sections ("none" if empty): SENT TODAY (with address used), LINK REQUESTS, CONFIRMED VENUES, NEW VENUE SIGN-UPS, READY FOR A PAGE, COUPLE ENQUIRIES (no personal details), LINKS WON, OPT-OUTS, BOUNCES, SOLE TRADERS NOT EMAILED, CALL LIST, NEEDS RORY, SITE CHANGES, TOTALS (sent today vs limit, bounces last 7 days, replies so far, links won to date, pages read). Then one short message to Rory headed "Aisle & Acre desk 💍" with SendUserMessage if available.
-Page reader: at most 40 pages a run.
+Page reader: at most 60 pages a run.
