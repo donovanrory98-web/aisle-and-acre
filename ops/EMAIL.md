@@ -10,4 +10,6 @@ Rory, 13 Dec 2026: "go for a little bit more than 12 a day ... because you're na
 - 4 to 10 Jan 2027: 30 a day. 11 to 17 Jan: 45 a day. 18 to 24 Jan: 60 a day. From 25 Jan: 75 a day, and never more until Rory says so.
 - FLOOR: send at least 80% of the day's number. The whole UK is in scope, so running short means widening the search (next county, next register, next lead source in ops/DESK.md), not stopping. If you still end below 80%, say exactly why first in the report.
 - Work fast: find leads in batches (a whole county or register page at a time), check Ltd status for the batch, then write and send. Don't spend the page budget on one business.
+- IF A SOURCE CAN'T BE READ (a register or directory page that is script-driven, blocked or empty), don't stop: switch straight to web search for businesses of that type, town by town, and qualify each one on its OWN website (email printed there, limited company shown there or found on Companies House). Never let one unreadable source cause a shortfall.
+- Budget for volume: read up to 80 pages a run if that's what hitting the daily number takes.
 - Hold at the current step (don't move up) if bounces over the last 7 days are above 2% or any spam or limit warning appeared. Send one at a time, never more than 10 in a burst.
