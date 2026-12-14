@@ -286,6 +286,71 @@
    "booking": "",
    "url": "https://horstedplace.co.uk/weddings/showcases/",
    "county": "Sussex"
+  },
+  {
+   "venue": "Swinton Park",
+   "slug": "",
+   "town": "Masham",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "when": "Sun 10 Jan, 10am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at Swinton Park, 10am to 3pm, booked in advance through the venue.",
+   "booking": "register",
+   "url": "https://www.swintonestate.com/events/wedding-open-day/",
+   "county": "Yorkshire"
+  },
+  {
+   "venue": "Swinton Park",
+   "slug": "",
+   "town": "Masham",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb, 10am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at Swinton Park, 10am to 3pm, booked in advance through the venue.",
+   "booking": "register",
+   "url": "https://www.swintonestate.com/events/wedding-open-day/",
+   "county": "Yorkshire"
+  },
+  {
+   "venue": "High House",
+   "slug": "",
+   "town": "Althorne, near Chelmsford",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "when": "Sat 16 Jan, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at High House, 11am to 3pm.",
+   "booking": "",
+   "url": "https://www.highhouseweddings.com/contact/wedding-open-days/",
+   "county": "Essex"
+  },
+  {
+   "venue": "High House",
+   "slug": "",
+   "town": "Althorne, near Chelmsford",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "when": "Sat 20 Feb, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at High House, 11am to 3pm.",
+   "booking": "",
+   "url": "https://www.highhouseweddings.com/contact/wedding-open-days/",
+   "county": "Essex"
+  },
+  {
+   "venue": "High House",
+   "slug": "",
+   "town": "Althorne, near Chelmsford",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "when": "Sat 13 Mar, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at High House, 11am to 3pm.",
+   "booking": "",
+   "url": "https://www.highhouseweddings.com/contact/wedding-open-days/",
+   "county": "Essex"
   }
  ]
 }
