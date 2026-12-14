@@ -1,7 +1,7 @@
 [build]
   ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ data/ tools/"
   publish = "site"
-  command = "python3 tools/build_open_days.py || true"
+  command = "(python3 tools/build_open_days.py || true) && (python3 tools/legal_links.py || true)"
   functions = "netlify/functions"
 
 [functions]
