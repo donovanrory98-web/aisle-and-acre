@@ -2,6 +2,32 @@
  "_note": "Wedding open days, showcases and fairs at Sussex (and from Jan 2027 Kent) venues. Facts ONLY from the venue's own website or booking page (or the venue's email). Fields: venue (name), slug (site/venues/<slug>.html if we list it, else \"\"), town, start/end ISO dates (end = last day), when (short label incl. times if stated), title (short: 'Wedding showcase'), text (one or two plain sentences, no prices), booking ('register' | 'drop-in' | 'appointment' | ''), url (venue's own page). Each becomes its own page at /open-days/<id> with Google Event markup; past ones drop off at build. Aim for 30+ upcoming at any time, especially January to March. NATIONAL from 13 Dec 2026: open days, showcases and wedding fairs held AT a venue anywhere in the UK may be added. Add 'county' to every entry (e.g. 'Sussex', 'Kent', 'Essex', 'Yorkshire', 'Surrey', 'Hampshire', 'Cheshire', 'Devon'; keep 'Sussex' for both Sussex counties). A county gets its own page at /open-days/<county-slug>.html once it has 3 upcoming dates.",
  "events": [
   {
+   "venue": "Hornington Manor",
+   "slug": "",
+   "town": "near York",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "when": "Sat 2 Jan 12pm to Sun 3 Jan 4pm",
+   "title": "Engagement showcase weekend",
+   "text": "See wedding styling in the Ceremony Barn and Dining Barn, look round the farmhouse accommodation and shepherd huts and meet the team. Free tickets from the venue's booking page.",
+   "booking": "register",
+   "url": "https://www.tickettailor.com/events/horningtonmanorevents/2445344",
+   "county": "Yorkshire"
+  },
+  {
+   "venue": "Froyle Park",
+   "slug": "",
+   "town": "Alton",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "when": "Sat 9 and Sun 10 Jan, all day",
+   "title": "Wedding showcase weekend",
+   "text": "Froyle Park opens its doors for all-day January showcase events at the historic country house. Book through the venue's website.",
+   "booking": "register",
+   "url": "https://froylepark.com/",
+   "county": "Hampshire"
+  },
+  {
    "venue": "Horsted Place",
    "slug": "horsted-place",
    "town": "Uckfield",
@@ -12,19 +38,6 @@
    "text": "Tour the ceremony, reception and event spaces, meet the event coordinators and taste menu samples; pre-booking is advised.",
    "booking": "register",
    "url": "https://horstedplace.co.uk/weddings/showcases/",
-   "county": "Sussex"
-  },
-  {
-   "venue": "Field Place Manor House & Barns",
-   "slug": "",
-   "town": "Worthing",
-   "start": "2027-01-10",
-   "end": "2027-01-10",
-   "when": "Sun 10 Jan, 10am to 2pm",
-   "title": "Wedding showcase",
-   "text": "Winter Wedding Showcase at Field Place Manor House & Barns in Worthing, 10am to 2pm; free places can be booked online.",
-   "booking": "register",
-   "url": "https://fieldplace.co.uk/wedding-showcase/",
    "county": "Sussex"
   },
   {
@@ -41,17 +54,17 @@
    "county": "Sussex"
   },
   {
-   "venue": "Swinton Park",
+   "venue": "Field Place Manor House & Barns",
    "slug": "",
-   "town": "Masham",
+   "town": "Worthing",
    "start": "2027-01-10",
    "end": "2027-01-10",
-   "when": "Sun 10 Jan, 10am to 3pm",
-   "title": "Wedding open day",
-   "text": "Wedding open day at Swinton Park, 10am to 3pm, booked in advance through the venue.",
+   "when": "Sun 10 Jan, 10am to 2pm",
+   "title": "Wedding showcase",
+   "text": "Winter Wedding Showcase at Field Place Manor House & Barns in Worthing, 10am to 2pm; free places can be booked online.",
    "booking": "register",
-   "url": "https://www.swintonestate.com/events/wedding-open-day/",
-   "county": "Yorkshire"
+   "url": "https://fieldplace.co.uk/wedding-showcase/",
+   "county": "Sussex"
   },
   {
    "venue": "Rowhill Grange",
@@ -67,6 +80,32 @@
    "county": "Kent"
   },
   {
+   "venue": "Swinton Park",
+   "slug": "",
+   "town": "Masham",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "when": "Sun 10 Jan, 10am to 3pm",
+   "title": "Wedding open day",
+   "text": "Wedding open day at Swinton Park, 10am to 3pm, booked in advance through the venue.",
+   "booking": "register",
+   "url": "https://www.swintonestate.com/events/wedding-open-day/",
+   "county": "Yorkshire"
+  },
+  {
+   "venue": "Tylney Hall",
+   "slug": "",
+   "town": "Hook",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "when": "Thu 14 Jan, 5.30pm to 8pm",
+   "title": "Wedding open evening",
+   "text": "A guided tour of the hotel with the suites set up for ceremonies and receptions, and time with the wedding coordinators. By appointment only: contact the wedding team to arrange a time.",
+   "booking": "appointment",
+   "url": "https://www.tylneyhall.co.uk/wedding-open-evening-hampshire",
+   "county": "Hampshire"
+  },
+  {
    "venue": "East Sussex National",
    "slug": "east-sussex-national",
    "town": "Uckfield",
@@ -78,6 +117,19 @@
    "booking": "",
    "url": "https://eastsussexnational.co.uk/weddings-social-events/weddings/wedding-fairs/",
    "county": "Sussex"
+  },
+  {
+   "venue": "Froyle Park",
+   "slug": "",
+   "town": "Alton",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "when": "Sat 16 and Sun 17 Jan, all day",
+   "title": "Wedding showcase weekend",
+   "text": "Froyle Park opens its doors for all-day January showcase events at the historic country house. Book through the venue's website.",
+   "booking": "register",
+   "url": "https://froylepark.com/",
+   "county": "Hampshire"
   },
   {
    "venue": "High House",
@@ -93,17 +145,17 @@
    "county": "Essex"
   },
   {
-   "venue": "The Walled Garden at Cowdray",
-   "slug": "cowdray",
-   "town": "Midhurst",
+   "venue": "Carlton Towers",
+   "slug": "",
+   "town": "Carlton, near Goole",
    "start": "2027-01-17",
    "end": "2027-01-17",
-   "when": "Sun 17 Jan, 11am to 3pm",
-   "title": "Wedding open day",
-   "text": "Open day at The Walled Garden at Cowdray, 11am to 3pm.",
+   "when": "Sun 17 Jan, 1pm to 4pm",
+   "title": "Wedding showcase",
+   "text": "A wedding showcase with displays by Folletti Fleurs and some of their favourite suppliers, with the wedding team on hand. Free entry and parking; register your interest online.",
    "booking": "register",
-   "url": "https://www.cowdray.co.uk/events/the-walled-garden-wedding-open-day-170127/",
-   "county": "Sussex"
+   "url": "https://www.carltontowers.co.uk/events-2/wedding-showcase-with-folletti-fleurs-1",
+   "county": "Yorkshire"
   },
   {
    "venue": "East Sussex National",
@@ -132,6 +184,32 @@
    "county": "Kent"
   },
   {
+   "venue": "Oakley Hall Hotel",
+   "slug": "",
+   "town": "Basingstoke",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "See the event spaces dressed for a wedding, explore the grounds and gardens and meet the wedding team.",
+   "booking": "",
+   "url": "https://www.oakleyhall-park.com/weddings/wedding-fayres-open-days/",
+   "county": "Hampshire"
+  },
+  {
+   "venue": "The Walled Garden at Cowdray",
+   "slug": "cowdray",
+   "town": "Midhurst",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "Open day at The Walled Garden at Cowdray, 11am to 3pm.",
+   "booking": "register",
+   "url": "https://www.cowdray.co.uk/events/the-walled-garden-wedding-open-day-170127/",
+   "county": "Sussex"
+  },
+  {
    "venue": "Ashdown Park Hotel",
    "slug": "",
    "town": "Forest Row",
@@ -145,17 +223,17 @@
    "county": "Sussex"
   },
   {
-   "venue": "Selden Barns",
-   "slug": "selden-barns",
-   "town": "Patching, near Worthing",
-   "start": "2027-01-24",
+   "venue": "Froyle Park",
+   "slug": "",
+   "town": "Alton",
+   "start": "2027-01-23",
    "end": "2027-01-24",
-   "when": "Sun 24 Jan, 11am to 2pm",
-   "title": "Venue open day",
-   "text": "Venue open day at Selden Barns, 11am to 2pm.",
-   "booking": "",
-   "url": "https://seldenbarns.co.uk/wedding-venue-open-day/",
-   "county": "Sussex"
+   "when": "Sat 23 and Sun 24 Jan, all day",
+   "title": "Wedding showcase weekend",
+   "text": "Froyle Park opens its doors for all-day January showcase events at the historic country house. Book through the venue's website.",
+   "booking": "register",
+   "url": "https://froylepark.com/",
+   "county": "Hampshire"
   },
   {
    "venue": "Langshott Manor",
@@ -169,6 +247,19 @@
    "booking": "register",
    "url": "https://alexanderhotels.co.uk/langshott-manor/exclusive-use-wedding-venue-in-surrey-old/showcases-open-evenings/",
    "county": "Surrey"
+  },
+  {
+   "venue": "Selden Barns",
+   "slug": "selden-barns",
+   "town": "Patching, near Worthing",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan, 11am to 2pm",
+   "title": "Venue open day",
+   "text": "Venue open day at Selden Barns, 11am to 2pm.",
+   "booking": "",
+   "url": "https://seldenbarns.co.uk/wedding-venue-open-day/",
+   "county": "Sussex"
   },
   {
    "venue": "Buxted Park Hotel",
@@ -197,17 +288,17 @@
    "county": "Essex"
   },
   {
-   "venue": "Horsted Place",
-   "slug": "horsted-place",
-   "town": "Uckfield",
-   "start": "2027-02-20",
-   "end": "2027-02-20",
-   "when": "Sat 20 Feb",
-   "title": "Wedding and events open day",
-   "text": "Tour the ceremony, reception and event spaces, meet the event coordinators and taste menu samples; pre-booking is advised.",
-   "booking": "register",
-   "url": "https://horstedplace.co.uk/weddings/showcases/",
-   "county": "Sussex"
+   "venue": "Oakley Hall Hotel",
+   "slug": "",
+   "town": "Basingstoke",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan, 11am to 3pm",
+   "title": "Dry hire wedding open day",
+   "text": "An open day for couples considering dry hire: see the spaces dressed for a wedding and meet the team.",
+   "booking": "",
+   "url": "https://www.oakleyhall-park.com/weddings/wedding-fayres-open-days/",
+   "county": "Hampshire"
   },
   {
    "venue": "High House",
@@ -223,6 +314,19 @@
    "county": "Essex"
   },
   {
+   "venue": "Horsted Place",
+   "slug": "horsted-place",
+   "town": "Uckfield",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "when": "Sat 20 Feb",
+   "title": "Wedding and events open day",
+   "text": "Tour the ceremony, reception and event spaces, meet the event coordinators and taste menu samples; pre-booking is advised.",
+   "booking": "register",
+   "url": "https://horstedplace.co.uk/weddings/showcases/",
+   "county": "Sussex"
+  },
+  {
    "venue": "Hythe Imperial Hotel",
    "slug": "",
    "town": "Hythe",
@@ -236,6 +340,19 @@
    "county": "Kent"
   },
   {
+   "venue": "Gorse Hill",
+   "slug": "",
+   "town": "Woking",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb, 12pm to 3pm",
+   "title": "Wedding open day",
+   "text": "See the Edwardian mansion house and Garden Suite dressed for a wedding, explore the grounds and talk to the wedding team.",
+   "booking": "",
+   "url": "https://www.gorsehillsurrey.com/weddings/showcase",
+   "county": "Surrey"
+  },
+  {
    "venue": "Swinton Park",
    "slug": "",
    "town": "Masham",
@@ -247,6 +364,19 @@
    "booking": "register",
    "url": "https://www.swintonestate.com/events/wedding-open-day/",
    "county": "Yorkshire"
+  },
+  {
+   "venue": "Barnett Hill",
+   "slug": "",
+   "town": "Guildford",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "when": "Sat 27 Feb",
+   "title": "Wedding showcase",
+   "text": "Tour the venue and grounds with the wedding team and browse displays from the venue's recommended suppliers. Add your name to the guest list on the venue's page.",
+   "booking": "register",
+   "url": "https://alexanderhotels.co.uk/barnett-hill/weddings/wedding-showcase-open-evenings/",
+   "county": "Surrey"
   },
   {
    "venue": "East Sussex National",
