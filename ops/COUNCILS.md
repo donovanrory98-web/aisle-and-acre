@@ -17,6 +17,8 @@ Not: newspapers (Rory sends press himself), paid directories, businesses (they'r
 5. Send with GMAIL_SEND_EMAIL from the site's own address (ops/WEB.md "Sender name"). Log each under COUNCIL AND TOURISM ASKS in the report: organisation | address | the page on their site it's printed on | our page offered.
 These do NOT count towards the 20 business first emails. If you can't reach 15, say exactly why in the report. None 21 Dec to 3 Jan (offices closed; asks get lost) — restart 4 Jan.
 
+FINDING ADDRESSES (if you are short of 15): town and parish councils almost always print the clerk's address (clerk@..., townclerk@..., office@...) on their contact or councillors page; use those for parish and town councils near our listings. Tourism information centres and BIDs usually print info@ or tourism@ on their contact page. Work through many small councils rather than stopping at the big ones that only have forms.
+
 ## The email
 Subject: "A free guide to [the site's subject] in [their area]" (e.g. "A free guide to vineyards you can visit in Kent")
 

@@ -39,3 +39,6 @@ Tested 15 Dec: on the Composio "portfolio" account (gmail_tret-talbot), GMAIL_RE
 - To reply or chase: GMAIL_SEND_EMAIL with from_email = this site's address (e.g. rory@thatchandtrail.com), recipient_email = the address they wrote from, subject = "Re: " + the thread's subject exactly, include_signature false, and keep any bcc rule. Quote nothing; write a short standalone reply that makes sense on its own.
 - Drafts for Rory (NEEDS RORY) are fine to create with GMAIL_CREATE_EMAIL_DRAFT because Rory sends those himself; never send them.
 - The old Gmail accounts (thatchandtrail@gmail.com, aisleandacre@gmail.com, wattwellguide@gmail.com) show "Rory" already, so replies in their own threads are fine as before.
+
+## Links in emails
+Always type our links fresh and in full, e.g. https://thatchandtrail.com/near/tunbridge-wells. NEVER copy a link out of an earlier email in the thread: Gmail rewrites those as https://www.google.com/url?q=... redirects, which look like spam and pass no link value. Before sending, check the body contains no "google.com/url".
