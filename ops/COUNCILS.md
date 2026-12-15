@@ -10,12 +10,12 @@ Public bodies and charities only (PECR allows these; no Ltd test needed):
 Not: newspapers (Rory sends press himself), paid directories, businesses (they're on the normal desk steps).
 
 ## How (each run)
-1. Pick up to 10 organisations a run, a new county or area each run so we spread across England (and Wales where the site covers it). Prefer areas where the site has the most listings.
+1. Send to 15 organisations a run (Rory, 15 Dec: "really go for this ... show that we are keen"); keep going down the list until you reach 15, a new county or area each run so we spread across England (and Wales where the site covers it). Prefer areas where the site has the most listings.
 2. Read their page with leadcheck (ops/WEB.md). Only ask where there's a real page that our page would fit: a visitor, things-to-do, useful-links, advice or resources page. Note its URL and one true, specific detail from it.
 3. Find the address printed on their own website (tourism, communications, visitor information, webmaster or the team that owns that page). Never guess an address. A contact form only = list under COUNCIL FORMS FOR RORY and move on.
 4. Check our sent mail for that organisation first. One ask and one chase (after 7 working days) per organisation, ever. Respect any "no".
 5. Send with GMAIL_SEND_EMAIL from the site's own address (ops/WEB.md "Sender name"). Log each under COUNCIL AND TOURISM ASKS in the report: organisation | address | the page on their site it's printed on | our page offered.
-These do NOT count towards the 20 business first emails. None 21 Dec to 3 Jan (offices closed; asks get lost) — restart 4 Jan.
+These do NOT count towards the 20 business first emails. If you can't reach 15, say exactly why in the report. None 21 Dec to 3 Jan (offices closed; asks get lost) — restart 4 Jan.
 
 ## The email
 Subject: "A free guide to [the site's subject] in [their area]" (e.g. "A free guide to vineyards you can visit in Kent")
@@ -25,14 +25,14 @@ Hope you're well. I came across your [their page name] and [one true, specific d
 I run [Site] ([domain]), a small, free guide to [one line: what the site covers, the verified part included].
 It's completely free to use, there's nothing to pay.
 I thought our [page name] might be useful to your [visitors / residents]: [full URL, a county or area page where we have one]
-If you think it would help, would you be happy to add it to your [their page name] page? I'm also very happy to have a quick call if that's easier, just let me know a good time.
+If you think it would help, would you be happy to add it to your [their page name] page? I'd really love to help your visitors find [the thing in their area], so I'm also very happy to have a quick call if that's easier, just let me know a good time. If it helps, I can send a short paragraph about [the subject] in [their area] that you're welcome to use on your page, or put together a page just for [their area].
 And if you'd rather I didn't email again, just say and I won't.
 Thank you!
 Best wishes,
 Rory
 [Site]"
 
-Free line for Thatch & Trail: "It's completely free to use, there's nothing to pay." Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
+Free line for Thatch & Trail: "It's completely free to use, there's nothing to pay." If they say yes to the paragraph: write 2 to 3 plain, true sentences from our own page's figures, ending with our link, and send it the same day. If they say yes to an area page: list it under NEEDS RORY ("area page wanted: [area], [organisation]"). Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
 
 ## Pages to offer, by site
 - Thatch & Trail: /guide/english-vineyards-in-numbers (best for tourism boards: free CSV, county table), the county pages (/kent/, /sussex/, /hampshire/ ...), /guide/vineyards-by-train (community rail, councils), /guide/dog-friendly-vineyards-<county>, /guide/whats-on-at-vineyards-<county>, farm shops and PYO pages. Targets: tourism boards, council "things to do" pages, National Landscapes (High Weald, Surrey Hills, Kent Downs, South Downs NPA), community rail.
