@@ -26,6 +26,9 @@ Venues with no printed wedding email go on the CALL LIST.
 ## Step 3: links (Tuesdays and Thursdays; up to 6 a run, none 21 Dec to 3 Jan; they count towards the limit)
 Targets anywhere in the UK: wedding suppliers with a "venues we love" or resources page (photographers, florists, celebrants, planners, cake makers, bridalwear), local tourism and town sites with a weddings page, independent wedding blogs. Pages to offer (read first): /open-days/index.html and the county open-days pages (best in January), /venues.html, the venue-type pages, /guides/just-engaged.html, /guides/questions-to-ask-a-wedding-venue.html. Never offer anything in return.
 
+## Step 3b: councils and tourism boards (EVERY weekday run, up to 10, not counted in the 20 first emails; none 21 Dec to 3 Jan)
+Follow ops/COUNCILS.md exactly: public bodies and charities only, address printed on their own site, one ask and one chase each, the email there (it offers a quick call). Add COUNCIL AND TOURISM ASKS and COUNCIL FORMS FOR RORY to the report.
+
 ## Step 4: site and report
 Venue photos a venue says we can use: save as site/assets/img/<slug>-photo.jpg and list for Rory; don't change page artwork. Removal or "no longer host weddings": list for Rory. Run python3 tools/build_open_days.py and python3 tools/check_site.py (0 errors); commit and push once if anything changed (rule 11).
 Report: ONE email from rory@aisleandacre.co.uk to aisleandacre@gmail.com, subject "[Aisle & Acre desk] [today]", plain text, sections ("none" if empty): SENT TODAY (with address used), LINK REQUESTS, CONFIRMED VENUES, NEW VENUE SIGN-UPS, READY FOR A PAGE, COUPLE ENQUIRIES (no personal details), LINKS WON, OPT-OUTS, BOUNCES, SOLE TRADERS NOT EMAILED, CALL LIST, NEEDS RORY, SITE CHANGES, TOTALS (sent today vs limit, bounces last 7 days, replies so far, links won to date, pages read). Then one short message to Rory headed "Aisle & Acre desk 💍" with SendUserMessage if available.
