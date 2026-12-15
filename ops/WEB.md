@@ -34,8 +34,8 @@ A batch of 10 takes about a minute. Never stop the run because some sites fail: 
 If the Composio sandbox itself errors twice in a row, carry on from WebSearch results alone (the snippet often shows the email and "Ltd"), but still never call WebFetch. Say so in your report.
 
 ## Sender name: replies must show "Rory", never Rory's surname (15 Dec 2026)
-Tested 15 Dec: on the Composio "portfolio" account (gmail_tret-talbot), GMAIL_SEND_EMAIL with subject "Re: <thread subject>" (never GMAIL_REPLY_TO_THREAD: it shows Rory's surname; see ops/WEB.md) and GMAIL_CREATE_EMAIL_DRAFT + GMAIL_SEND_DRAFT both send as "Rory Donovan" (Composio uses the Google profile name). GMAIL_SEND_EMAIL with from_email set sends as "Rory" (the Send-as name). Rory's rule: no surname in any email. So, on the portfolio account:
-- NEVER use GMAIL_SEND_EMAIL with subject "Re: <thread subject>" (never GMAIL_REPLY_TO_THREAD: it shows Rory's surname; see ops/WEB.md), GMAIL_CREATE_EMAIL_DRAFT or GMAIL_SEND_DRAFT to send anything to a business or organisation.
+Tested 15 Dec: on the Composio "portfolio" account (gmail_tret-talbot), GMAIL_REPLY_TO_THREAD and GMAIL_CREATE_EMAIL_DRAFT + GMAIL_SEND_DRAFT both send as "Rory Donovan" (Composio uses the Google profile name). GMAIL_SEND_EMAIL with from_email set sends as "Rory" (the Send-as name). Rory's rule: no surname in any email. So, on the portfolio account:
+- NEVER use GMAIL_REPLY_TO_THREAD, GMAIL_CREATE_EMAIL_DRAFT or GMAIL_SEND_DRAFT to send anything to a business or organisation.
 - To reply or chase: GMAIL_SEND_EMAIL with from_email = this site's address (e.g. rory@thatchandtrail.com), recipient_email = the address they wrote from, subject = "Re: " + the thread's subject exactly, include_signature false, and keep any bcc rule. Quote nothing; write a short standalone reply that makes sense on its own.
 - Drafts for Rory (NEEDS RORY) are fine to create with GMAIL_CREATE_EMAIL_DRAFT because Rory sends those himself; never send them.
 - The old Gmail accounts (thatchandtrail@gmail.com, aisleandacre@gmail.com, wattwellguide@gmail.com) show "Rory" already, so replies in their own threads are fine as before.
