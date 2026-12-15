@@ -23,6 +23,7 @@ Subject: "A free guide to [the site's subject] in [their area]" (e.g. "A free gu
 "Hi [first name if the page names the person responsible, otherwise the team's proper name, e.g. "Visit Kent team"; never just "team"],
 Hope you're well. I came across your [their page name] and [one true, specific detail from it].
 I run [Site] ([domain]), a small, free guide to [one line: what the site covers, the verified part included].
+I've already put in the work for [their area]: [one true figure from our page, e.g. "all 28 vineyards you can visit in East Sussex, 22 checked directly with the estates"], so the opening days, tours and details are right and kept up to date.
 It's completely free to use, there's nothing to pay.
 I thought our [page name] might be useful to your [visitors / residents]: [full URL, a county or area page where we have one]
 If you think it would help, would you be happy to add it to your [their page name] page? I'd really love to help your visitors find [the thing in their area], so I'm also very happy to have a quick call if that's easier, just let me know a good time. If it helps, I can send a short paragraph about [the subject] in [their area] that you're welcome to use on your page, or put together a page just for [their area].
