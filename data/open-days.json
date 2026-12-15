@@ -41,6 +41,19 @@
    "county": "Sussex"
   },
   {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "when": "Sat 9 Jan, 10.30am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-9th-january/",
+   "county": "Cheshire"
+  },
+  {
    "venue": "Buxted Park Hotel",
    "slug": "buxted-park",
    "town": "Uckfield",
@@ -65,6 +78,19 @@
    "booking": "register",
    "url": "https://fieldplace.co.uk/wedding-showcase/",
    "county": "Sussex"
+  },
+  {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "when": "Sun 10 Jan, 11am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-sunday-10th-january/",
+   "county": "Cheshire"
   },
   {
    "venue": "Rowhill Grange",
@@ -145,6 +171,19 @@
    "county": "Essex"
   },
   {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "when": "Sat 16 Jan, 10.30am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-saturday-16th-january/",
+   "county": "Cheshire"
+  },
+  {
    "venue": "Carlton Towers",
    "slug": "",
    "town": "Carlton, near Goole",
@@ -171,6 +210,19 @@
    "county": "Sussex"
   },
   {
+   "venue": "Fanhams Hall",
+   "slug": "",
+   "town": "Ware",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 9am to 1pm",
+   "title": "Wedding experience day",
+   "text": "Explore the country mansion's ceremony and reception rooms and grounds, with ideas and advice for planning your wedding.",
+   "booking": "",
+   "url": "https://www.exclusive.co.uk/fanhams-hall/highlights/wedding-experience-day/",
+   "county": "Hertfordshire"
+  },
+  {
    "venue": "Hythe Imperial Hotel",
    "slug": "",
    "town": "Hythe",
@@ -184,6 +236,19 @@
    "county": "Kent"
   },
   {
+   "venue": "Mottram Hall",
+   "slug": "",
+   "town": "Prestbury",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 11am to 2pm",
+   "title": "Wedding open day",
+   "text": "Wander through the wedding spaces, chat to the wedding coordinators and meet hand-picked suppliers at the Cheshire estate hotel.",
+   "booking": "",
+   "url": "https://www.champneys.com/hotels/mottram-hall/weddings/wedding-fairs.html",
+   "county": "Cheshire"
+  },
+  {
    "venue": "Oakley Hall Hotel",
    "slug": "",
    "town": "Basingstoke",
@@ -195,6 +260,19 @@
    "booking": "",
    "url": "https://www.oakleyhall-park.com/weddings/wedding-fayres-open-days/",
    "county": "Hampshire"
+  },
+  {
+   "venue": "Pennyhill Park",
+   "slug": "",
+   "town": "Bagshot",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 11am to 3pm",
+   "title": "Wedding experience day",
+   "text": "A winter wedding open day with a one-to-one showround of the dressed wedding spaces, bubbles and canapés.",
+   "booking": "appointment",
+   "url": "https://www.exclusive.co.uk/pennyhill-park/highlights/wedding-experience-day/",
+   "county": "Surrey"
   },
   {
    "venue": "The Walled Garden at Cowdray",
@@ -236,6 +314,45 @@
    "county": "Hampshire"
   },
   {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "when": "Sat 23 Jan, 10.30am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-saturday-23rd-january/",
+   "county": "Cheshire"
+  },
+  {
+   "venue": "The Manor House",
+   "slug": "",
+   "town": "Castle Combe",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "when": "Sat 23 and Sun 24 Jan",
+   "title": "Wedding experience weekend",
+   "text": "Explore the 14th century house, its Italian gardens and the newly refurbished Dunstanville Suite. One-to-one appointments only with the wedding team.",
+   "booking": "appointment",
+   "url": "https://www.exclusive.co.uk/the-manor-house/highlights/wedding-experience-day/",
+   "county": "Wiltshire"
+  },
+  {
+   "venue": "Lainston House",
+   "slug": "",
+   "town": "Winchester",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan, 9am to 3pm",
+   "title": "Wedding experience day",
+   "text": "See the ceremony and reception spaces dressed for a wedding and walk the grounds. Couples book a private one-to-one showround with the weddings team.",
+   "booking": "appointment",
+   "url": "https://www.exclusive.co.uk/lainston-house/highlights/wedding-showcase/",
+   "county": "Hampshire"
+  },
+  {
    "venue": "Langshott Manor",
    "slug": "",
    "town": "Horley",
@@ -247,6 +364,19 @@
    "booking": "register",
    "url": "https://alexanderhotels.co.uk/langshott-manor/exclusive-use-wedding-venue-in-surrey-old/showcases-open-evenings/",
    "county": "Surrey"
+  },
+  {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan, 10.30am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-sunday-24th-january/",
+   "county": "Cheshire"
   },
   {
    "venue": "Selden Barns",
@@ -301,6 +431,32 @@
    "county": "Hampshire"
   },
   {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan, 11am to 3pm",
+   "title": "Wedding fayre",
+   "text": "The castle's own wedding fayre with suppliers from across the North West, live music and the wedding coordinators. It focuses on suppliers; for dressed rooms the castle suggests an open day.",
+   "booking": "drop-in",
+   "url": "https://www.peckfortoncastle.co.uk/event/peckforton-castles-wedding-fayre/",
+   "county": "Cheshire"
+  },
+  {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Sat 6 Feb, 10.30am to 3pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-saturday-6th-february/",
+   "county": "Cheshire"
+  },
+  {
    "venue": "High House",
    "slug": "",
    "town": "Althorne, near Chelmsford",
@@ -340,6 +496,19 @@
    "county": "Kent"
   },
   {
+   "venue": "Carden Park",
+   "slug": "",
+   "town": "Chester",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb, 11am to 3pm",
+   "title": "Luxury wedding fayre",
+   "text": "The Cheshire Luxury Wedding Fayre on the 1,000 acre Carden Park estate, run with Bouquet and Bells Wedding Fayres. Tickets are booked through the venue's page.",
+   "booking": "register",
+   "url": "https://www.cardenpark.co.uk/weddings/cheshire-wedding-fayre/",
+   "county": "Cheshire"
+  },
+  {
    "venue": "Gorse Hill",
    "slug": "",
    "town": "Woking",
@@ -351,6 +520,19 @@
    "booking": "",
    "url": "https://www.gorsehillsurrey.com/weddings/showcase",
    "county": "Surrey"
+  },
+  {
+   "venue": "Peckforton Castle",
+   "slug": "",
+   "town": "Tarporley",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb, 10.30am to 3.30pm",
+   "title": "Wedding open day",
+   "text": "A private tour of the castle dressed for a wedding with a member of the wedding team. By appointment only: contact the castle's wedding team to book a slot.",
+   "booking": "appointment",
+   "url": "https://www.peckfortoncastle.co.uk/event/wedding-open-day-sunday-21st-february/",
+   "county": "Cheshire"
   },
   {
    "venue": "Swinton Park",
