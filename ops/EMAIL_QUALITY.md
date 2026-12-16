@@ -75,7 +75,7 @@ If you'd rather not be listed, just say and I'll take it down.
 ### Wattwell (installers)
 Subject: [Company] on Wattwell
 Hi [first name],
-[KEEP RORY'S APPROVED INTRO LINE FROM ops/DESK.md IF IT IS STILL THERE] I'm adding MCS certified installers in [county] to Wattwell, a free guide that helps homeowners check their grants and find someone local. It opens in March.
+I'm adding MCS certified installers in [county] to Wattwell, a free guide that helps homeowners check their grants and find someone local. It opens in March.
 [Specific line, e.g. "Good to see you fit both air source heat pumps and batteries."]
 Would you like [Company] included? A one word yes is plenty, and I'll take the details from your MCS entry.
 It's completely free to be listed on Wattwell, there's nothing to pay.
