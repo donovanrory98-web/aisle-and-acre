@@ -2,6 +2,19 @@
  "_note": "Wedding open days, showcases and fairs at Sussex (and from Jan 2027 Kent) venues. Facts ONLY from the venue's own website or booking page (or the venue's email). Fields: venue (name), slug (site/venues/<slug>.html if we list it, else \"\"), town, start/end ISO dates (end = last day), when (short label incl. times if stated), title (short: 'Wedding showcase'), text (one or two plain sentences, no prices), booking ('register' | 'drop-in' | 'appointment' | ''), url (venue's own page). Each becomes its own page at /open-days/<id> with Google Event markup; past ones drop off at build. Aim for 30+ upcoming at any time, especially January to March. NATIONAL from 13 Dec 2026: open days, showcases and wedding fairs held AT a venue anywhere in the UK may be added. Add 'county' to every entry (e.g. 'Sussex', 'Kent', 'Essex', 'Yorkshire', 'Surrey', 'Hampshire', 'Cheshire', 'Devon'; keep 'Sussex' for both Sussex counties). A county gets its own page at /open-days/<county-slug>.html once it has 3 upcoming dates.",
  "events": [
   {
+   "venue": "The Ridgeway Barns",
+   "slug": "",
+   "town": "near Swindon",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "when": "Sun 20 Dec, 1pm to 4pm",
+   "title": "Wedding open day",
+   "text": "A relaxed open afternoon: explore the barns, farmhouse and garden at your own pace and chat to the events team.",
+   "booking": "",
+   "url": "https://theridgewaybarns.co.uk/",
+   "county": "Wiltshire"
+  },
+  {
    "venue": "Hornington Manor",
    "slug": "",
    "town": "near York",
@@ -117,6 +130,19 @@
    "booking": "register",
    "url": "https://www.swintonestate.com/events/wedding-open-day/",
    "county": "Yorkshire"
+  },
+  {
+   "venue": "The Ridgeway Barns",
+   "slug": "",
+   "town": "near Swindon",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "when": "Sun 10 Jan, 1pm to 4pm",
+   "title": "Wedding open day",
+   "text": "A relaxed open afternoon: explore the barns, farmhouse and garden at your own pace and chat to the events team.",
+   "booking": "",
+   "url": "https://theridgewaybarns.co.uk/",
+   "county": "Wiltshire"
   },
   {
    "venue": "Tylney Hall",
@@ -275,6 +301,19 @@
    "county": "Surrey"
   },
   {
+   "venue": "The Ridgeway Barns",
+   "slug": "",
+   "town": "near Swindon",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan, 1pm to 4pm",
+   "title": "Wedding open day",
+   "text": "A relaxed open afternoon: explore the barns, farmhouse and garden at your own pace and chat to the events team.",
+   "booking": "",
+   "url": "https://theridgewaybarns.co.uk/",
+   "county": "Wiltshire"
+  },
+  {
    "venue": "The Walled Garden at Cowdray",
    "slug": "cowdray",
    "town": "Midhurst",
@@ -340,6 +379,19 @@
    "county": "Wiltshire"
   },
   {
+   "venue": "Ashridge House",
+   "slug": "",
+   "town": "Berkhamsted",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan, 11am to 3pm",
+   "title": "Wedding showcase",
+   "text": "See both wedding venues, the Grade I listed House and the restored Duke's Yard, styled for a wedding, with food and drink tasters and the venue's chosen suppliers. Free; register through the venue's page.",
+   "booking": "register",
+   "url": "https://www.ashridgehouse.org.uk/whats-on/wedding-showcase/",
+   "county": "Hertfordshire"
+  },
+  {
    "venue": "Lainston House",
    "slug": "",
    "town": "Winchester",
@@ -392,6 +444,19 @@
    "county": "Sussex"
   },
   {
+   "venue": "Hatfield Park",
+   "slug": "",
+   "town": "Hatfield",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Sat 30 Jan, 11am to 3pm",
+   "title": "Wedding fair",
+   "text": "See The Old Palace set for a ceremony and a banquet-style reception, walk the gardens and meet wedding suppliers in The Riding School. RSVP through the venue's page.",
+   "booking": "register",
+   "url": "https://hatfield-house.co.uk/our-venues/weddings/hatfield-park-wedding-fair/",
+   "county": "Hertfordshire"
+  },
+  {
    "venue": "Buxted Park Hotel",
    "slug": "buxted-park",
    "town": "Uckfield",
@@ -442,6 +507,32 @@
    "booking": "drop-in",
    "url": "https://www.peckfortoncastle.co.uk/event/peckforton-castles-wedding-fayre/",
    "county": "Cheshire"
+  },
+  {
+   "venue": "Stratton Court Barn",
+   "slug": "",
+   "town": "Bicester",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan, 10am to 3pm",
+   "title": "Wedding showcase",
+   "text": "Explore the Main Barn, The Byre and Ferne Wood fully styled, meet the team and suppliers, with fizz on arrival. Pre-register on the venue's page.",
+   "booking": "register",
+   "url": "https://www.strattoncourtbarn.co.uk/wedding-showcase-event",
+   "county": "Oxfordshire"
+  },
+  {
+   "venue": "The Ridgeway Barns",
+   "slug": "",
+   "town": "near Swindon",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan, 1pm to 4pm",
+   "title": "January showcase day",
+   "text": "The biggest of the venue's open events, held twice a year, with a handpicked selection of its favourite suppliers.",
+   "booking": "",
+   "url": "https://theridgewaybarns.co.uk/",
+   "county": "Wiltshire"
   },
   {
    "venue": "Peckforton Castle",
@@ -585,6 +676,19 @@
    "booking": "register",
    "url": "https://www.champneys.com/hotels/eastwell-manor/weddings/wedding-fairs.html",
    "county": "Kent"
+  },
+  {
+   "venue": "Stirrups Hotel",
+   "slug": "",
+   "town": "Bracknell",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "when": "Sun 28 Feb, 11am to 3pm",
+   "title": "Wedding showcase",
+   "text": "The Floyd Wedding Suite is set for a full wedding breakfast, with the hotel's key suppliers exhibiting and the wedding coordinators on hand. Register on the venue's page.",
+   "booking": "register",
+   "url": "https://www.stirrupshotel.co.uk/wedding-venue-berkshire",
+   "county": "Berkshire"
   },
   {
    "venue": "East Sussex National",
