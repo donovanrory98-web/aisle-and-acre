@@ -1,5 +1,7 @@
 # Councils and tourism boards: link requests (every weekday run)
 
+NO MONEY IN OUTREACH (Rory, 16 Dec 2026, overrides every template and older rule): first emails, chases and council or tourism asks never mention money at all. No 'free', 'no cost', 'nothing to pay' or 'free listing' in any subject or body. Delete the old free line wherever a template still has it. Tone: warm, friendly and happy, like someone who genuinely wants to help their business or their visitors. Only if someone ASKS whether it costs anything, reply: "There's no cost at all, I just want to help people find you."
+
 Why: our only links so far came from public bodies (a community rail partnership) and one estate. Councils, tourism boards and similar public or charity bodies link to free, useful local guides far more often than businesses do, and their links count for much more with Google.
 
 ## Who to ask
@@ -25,13 +27,12 @@ Finding a printed address is slow, so it is now split like the business lead ban
 - DESK, Step 3b: send to "ready" rows first (oldest first), set status "sent" with the date, and only search for new ones if the bank runs dry. Report the bank size left.
 
 ## The email
-Subject: "A free guide to [the site's subject] in [their area]" (e.g. "A free guide to vineyards you can visit in Kent")
+Subject: "A guide to [the site's subject] in [their area]" (e.g. "A guide to vineyards you can visit in Kent")
 
 "Hi [first name if the page names the person responsible, otherwise the team's proper name, e.g. "Visit Kent team"; never just "team"],
 Hope you're well. I came across your [their page name] and [one true, specific detail from it].
-I run [Site] ([domain]), a small, free guide to [one line: what the site covers, the verified part included].
+I run [Site] ([domain]), a small, independent guide to [one line: what the site covers, the verified part included].
 I've already put in the work for [their area]: [one true figure from our page, e.g. "all 28 vineyards you can visit in East Sussex, 22 checked directly with the estates"], so the opening days, tours and details are right and kept up to date.
-It's completely free to use, there's nothing to pay.
 I thought our [page name] might be useful to your [visitors / residents]: [full URL, a county or area page where we have one]
 If you think it would help, would you be happy to add it to your [their page name] page? I'd really love to help your visitors find [the thing in their area], so I'm also very happy to have a quick call if that's easier, just let me know a good time. If it helps, I can send a short paragraph about [the subject] in [their area] that you're welcome to use on your page, or put together a page just for [their area].
 And if you'd rather I didn't email again, just say and I won't.
@@ -40,7 +41,7 @@ Best wishes,
 Rory
 [Site]"
 
-Free line for Thatch & Trail: "It's completely free to use, there's nothing to pay." If they say yes to the paragraph: write 2 to 3 plain, true sentences from our own page's figures, ending with our link, and send it the same day. If they say yes to an area page: list it under NEEDS RORY ("area page wanted: [area], [organisation]"). Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
+Free line for Thatch & Trail: "" If they say yes to the paragraph: write 2 to 3 plain, true sentences from our own page's figures, ending with our link, and send it the same day. If they say yes to an area page: list it under NEEDS RORY ("area page wanted: [area], [organisation]"). Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
 
 ## Pages to offer, by site
 - Thatch & Trail: /guide/english-vineyards-in-numbers (best for tourism boards: free CSV, county table), the county pages (/kent/, /sussex/, /hampshire/ ...), /guide/vineyards-by-train (community rail, councils), /guide/dog-friendly-vineyards-<county>, /guide/whats-on-at-vineyards-<county>, farm shops and PYO pages. Targets: tourism boards, council "things to do" pages, National Landscapes (High Weald, Surrey Hills, Kent Downs, South Downs NPA), community rail.
