@@ -25,3 +25,7 @@ Rory: "the agents trying to locate leads found nothing, so the ones emailing had
 - Write one JSON line per lead to ops/leads.jsonl: {"added": "YYYY-MM-DD", "name": "", "type": "", "town": "", "county": "", "website": "", "email": "", "email_page": "", "ltd": "company name and number, and where you saw it", "details": ["", ""], "status": "ready"}.
 - Commit and push ops/leads.jsonl at the end of the run. This push is allowed even when nothing in site/, data/ or tools/ changed (ops/ doesn't trigger a Netlify build, so it costs nothing).
 - In your report add a line: "Lead bank: N ready (M added today)".
+
+
+## Stage C2 every run: the COUNCIL BANK
+Add at least 25 new council and tourism targets to ops/council_leads.jsonl exactly as ops/COUNCILS.md "COUNCIL BANK" says (addresses printed on their own site only). Keep at least 40 "ready" rows. Report how many you added and how many are ready.

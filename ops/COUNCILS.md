@@ -19,6 +19,11 @@ These do NOT count towards the 20 business first emails. If you can't reach 15, 
 
 FINDING ADDRESSES (if you are short of 15): town and parish councils almost always print the clerk's address (clerk@..., townclerk@..., office@...) on their contact or councillors page; use those for parish and town councils near our listings. Tourism information centres and BIDs usually print info@ or tourism@ on their contact page. Work through many small councils rather than stopping at the big ones that only have forms.
 
+## COUNCIL BANK (why: desks ran out of time finding addresses: 16 Dec sent 0, 3 and 10 of 15)
+Finding a printed address is slow, so it is now split like the business lead bank:
+- SCOUT, every run, Stage C2: add at least 25 new council and tourism targets for this site to ops/council_leads.jsonl, one JSON object per line: {"org","type":"council|tourism|fire|charity","area","page_url","page_name","detail" (one true specific line from their page),"email","email_found_on" (the URL where that address is printed),"offer_url" (our best page for them, read first),"status":"ready","added":"YYYY-MM-DD"}. Only addresses printed on their own site, mx true (leadcheck site). Town and parish clerks first, then tourism bodies, then fire services and charities. Check sent mail and the bank first so nobody is added twice. Push ops/council_leads.jsonl alone (rule 11 allows it).
+- DESK, Step 3b: send to "ready" rows first (oldest first), set status "sent" with the date, and only search for new ones if the bank runs dry. Report the bank size left.
+
 ## The email
 Subject: "A free guide to [the site's subject] in [their area]" (e.g. "A free guide to vineyards you can visit in Kent")
 
