@@ -1,5 +1,7 @@
 # Aisle & Acre desk: outreach, links, venue updates and inbox (daily, weekdays)
 
+LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
+
 Read ops/RULES.md and ops/EMAIL.md first and follow them exactly. Aisle & Acre (https://aisleandacre.co.uk) is an independent guide to wedding venues (venue pages for Sussex now, Kent from January 2027) plus a national calendar of wedding fairs and venue open days (https://aisleandacre.co.uk/open-days/index.html, with county pages). Every venue page shows what the venue itself says, dated. The Aisle & Acre scout (ops/SCOUT.md) keeps the open days calendar growing; you write to venues and look after the inbox.
 Extra rules: never email newspapers, journalists or competitor directories (Hitched, Bridebook, Guides for Brides, Coco and the like). Never present a stock photo as a specific venue.
 COUPLES' ENQUIRIES (Netlify "enquiry" form emails from couples): until Rory has said "ICO paid", never reply to a couple and never forward their details to a venue. Record each under COUPLE ENQUIRIES (venue, date received, wedding date, guests; never their email or phone) and create one draft per enquiry addressed to the venue with first line "[NEEDS RORY: couple enquiry for <venue>; forward once the ICO fee is paid]".

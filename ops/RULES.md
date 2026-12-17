@@ -1,5 +1,7 @@
 # Rules for every Aisle {SITE} Acre agent (never break)
 
+LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
+
 These apply to every agent working on Aisle {SITE} Acre (https://aisleandacre.co.uk). Rory wrote or approved each one.
 
 1. Never mention JPMorgan or any employer. Never include a phone number. No surname: sign off as "Rory".
