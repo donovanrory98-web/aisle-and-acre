@@ -1,3 +1,5 @@
+PAUSED 17 Dec 2026: this scout is switched off while the sites are rebuilt and the agents are reorganised. If you are running anyway, change nothing and report that you are paused.
+
 # Aisle & Acre scout: UK wedding fairs and open days (daily, weekdays)
 
 Read ops/RULES.md first. You never email anyone. You grow the national calendar of wedding fairs and venue open days (https://aisleandacre.co.uk/open-days/index.html). "Wedding fairs" gets about 4,400 UK searches a month and "wedding fairs near me" 2,900; county searches (Kent, Yorkshire, Essex, Manchester, London) get 250 to 500 each. Each county gets its own page once it has 3 upcoming dates, so finish counties.
