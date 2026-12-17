@@ -98,14 +98,15 @@ def main():
                 + (("<h2>Other open days coming up</h2><ul>" + "".join(f'<li><a href="{o["id"]}.html">{E(o["title"])} at {E(o["venue"])}</a>, {E(o["when"])}</li>' for o in others) + "</ul>") if others else "")
                 + f'<p class="small">From {E(e["venue"])}\'s own website. Dates can change, so check before you travel. Listed {TODAY.day} {TODAY:%B %Y}.</p>'
                 f'<p><a href="index.html">All wedding fairs and open days</a>' + (f' · <a href="{slugc(e.get("county", "Sussex"))}.html">{E(e.get("county", "Sussex"))} wedding fairs</a>' if e.get("county", "Sussex") in BIGC else '') + '</p></div></article>\n')
-        open(os.path.join(SITE, "open-days", e["id"] + ".html"), "w", encoding="utf-8").write(head + body + foot)
-        paths.append(path)
+        if False:  # one calendar, no page per open day (retired 17 Dec 2026: thin pages)
+            open(os.path.join(SITE, "open-days", e["id"] + ".html"), "w", encoding="utf-8").write(head + body + foot)
+            paths.append(path)
     # hub
     months = {}
     for e in evs:
         months.setdefault(dt.date.fromisoformat(e["start"]).strftime("%B %Y"), []).append(e)
     lis = "".join(f"<h2>{m}</h2><ul>" + "".join(
-        f'<li><a href="{e["id"]}.html"><b>{E(e["when"])}</b>: {E(e["title"])} at {E(e["venue"])}</a>, {E(e["town"])}, {E(e.get("county", "Sussex"))}</li>' for e in es) + "</ul>"
+        f'<li><b>{E(e["when"])}</b>: {E(e["title"])} at <a href="{E(e["url"], quote=True)}" rel="noopener">{E(e["venue"])}</a>, {E(e["town"])}, {E(e.get("county", "Sussex"))}. {E(e["text"])}</li>' for e in es) + "</ul>"
         for m, es in months.items())
     n = len(evs)
     span = f"{', '.join(list(months)[:2])}" if months else ""
@@ -115,7 +116,7 @@ def main():
     faq = [("When are wedding fairs and open days held?", f"January and February are the busiest months. Coming up: " + "; ".join(f'{e["venue"]} ({e["when"]})' for e in evs[:4]) + "." if evs else "None listed right now."),
            ("Do I need to book a wedding open day?", "Some venues ask you to register and some are appointment-only. Each listing says what the venue says, with a link to its own page.")]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": BASE + "/open-days/index.html", "dateModified": TODAY.isoformat()},
-          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+          ]
     head, crumbs, foot = shell(title, desc, "/open-days/index.html", '<li aria-current="page">Open days</li>', ld)
     body = (f'<main id="main">\n{crumbs}\n<article class="wrap guide"><header class="guide-head"><p class="eyebrow">Updated {TODAY.day} {TODAY:%B %Y}</p>'
             f'<h1>Wedding fairs and venue open days in the UK</h1><p class="lede">{n} chances to walk round a wedding venue before you book{", in " + span if span else ""}. '
@@ -130,7 +131,7 @@ def main():
         ce = [e for e in evs if e.get("county", "Sussex") == c]
         cm = {}
         for e in ce: cm.setdefault(dt.date.fromisoformat(e["start"]).strftime("%B %Y"), []).append(e)
-        clis = "".join(f"<h2>{m}</h2><ul>" + "".join(f'<li><a href="{e["id"]}.html"><b>{E(e["when"])}</b>: {E(e["title"])} at {E(e["venue"])}</a>, {E(e["town"])}</li>' for e in es) + "</ul>" for m, es in cm.items())
+        clis = "".join(f"<h2>{m}</h2><ul>" + "".join(f'<li><b>{E(e["when"])}</b>: {E(e["title"])} at <a href="{E(e["url"], quote=True)}" rel="noopener">{E(e["venue"])}</a>, {E(e["town"])}. {E(e["text"])}</li>' for e in es) + "</ul>" for m, es in cm.items())
         ct = f"{c} Wedding Fairs & Open Days {YR}"
         cdesc = f"{len(ce)} wedding fairs, open days and showcases at {c} wedding venues, soonest first, each from the venue's own website. Updated {TODAY.day} {TODAY:%b %Y}."[:158]
         cp = f"/open-days/{slugc(c)}.html"
@@ -144,7 +145,7 @@ def main():
     # venues.html section
     vp = os.path.join(SITE, "venues.html")
     v = open(vp, encoding="utf-8").read()
-    items = "".join(f'<li>{E(e["when"])}: <a href="open-days/{e["id"]}.html">{E(e["venue"])}</a>, {E(e["title"].lower())}.</li>' for e in evs[:8])
+    items = "".join(f'<li>{E(e["when"])}: <a href="{E(e["url"], quote=True)}" rel="noopener">{E(e["venue"])}</a>, {E(e["title"].lower())}.</li>' for e in evs[:8])
     sec = (f'<section class="wrap block narrow prose" id="wedding-open-days"><h2>Wedding venue open days coming up</h2>'
            f'<p>Planning your shortlist? These dates are advertised by the venues, updated {TODAY.day} {TODAY:%B %Y}. '
            f'<a href="open-days/index.html">See all {n} open days</a>.</p><ul>{items}</ul></section>')
