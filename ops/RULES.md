@@ -12,6 +12,9 @@ Every agent that changes this site follows these. They override any older instru
 6. Don't hand-edit generated pages: change the data file or the build script, run the build, check two pages, then push once.
 7. Venue facts come only from the venue (its website or its emails). tools/refine.py builds the comparison tables from each venue page's At-a-glance list and removes non-answers, so fill At-a-glance rows only with the venue's own words.
 8. Open days go into data/open-days.json only; the build lists them on /open-days/ and county calendars (no page per open day).
+10. LICENSED VENUES (22 Dec 2026): /licensed-wedding-venues/ (46 county pages) is built by tools/build_licensed.py from data/official/approved_venues.json, the GOV.UK approved premises list. Don't hand-edit those pages. When GOV.UK publishes a newer list, tell Rory in the report. Names and towns only: never add phone numbers or addresses from that list.
+11. FACTS AND CHOOSERS (22 Dec 2026): venue facts, "right for you", the hub "which" sections and three guides come from tools/which_guides.py. To change a venue fact, change it there, run which_guides.py then build_licensed.py, then check_site.py.
+12. ONE ADDRESS PER PAGE: tools/clean_urls.py runs last on deploy. Source files keep .html links; the live site has none. In emails and link requests use the address without .html.
 
 These apply to every agent working on Aisle & Acre (https://aisleandacre.co.uk). Rory wrote or approved each one.
 
