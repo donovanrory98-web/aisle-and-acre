@@ -583,3 +583,14 @@ table.compare td.dash{color:#A898A2}
 
 .tablewrap table.fit{min-width:0;width:100%}.tablewrap table.fit td,.tablewrap table.fit th{white-space:normal}.tablewrap table.fit th[scope=row]{width:7.5rem}
 #right-for-you h3{margin:16px 0 8px}#right-for-you p{margin-top:14px}#which .compare-list+p{margin-top:14px}.prose .tablewrap+p{margin-top:14px}
+
+/* lv:start */
+.lvtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}.lvtop figure{margin:0}.lvmap{width:100%;height:auto;background:#F6ECE8;border-radius:4px}.lvmap circle{opacity:.82}.lvmap.nat circle{opacity:.6}.lvmap text{font:600 15px Figtree,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#F6ECE8;stroke-width:5px}.lvtop figcaption{font-size:.92rem;color:var(--ink2);margin-top:10px}
+.lvleg{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 16px}.lvleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.lvk h3{margin:30px 0 8px;font-size:1.3rem}.lvk h3 span{color:var(--ink2);font-size:1rem}.lvl{list-style:none;padding:0;margin:0;columns:3 230px;column-gap:36px}.lvl li,.lvt li{break-inside:avoid;padding:6px 0;line-height:1.35}.lvl small{display:block;color:var(--ink2);font-size:.88rem}
+.lvt{columns:4 200px;column-gap:36px;margin-top:12px}.lvt div{break-inside:avoid;margin-bottom:22px}.lvt h3{font-size:1.12rem;margin:0 0 4px}.lvt ul{list-style:none;padding:0;margin:0}.lvones{margin-top:16px;max-width:90ch;color:var(--ink2)}
+.lvc{list-style:none;padding:0;columns:2 320px;column-gap:56px}.lvc li{display:grid;grid-template-columns:13rem 1fr 2.6rem;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line);break-inside:avoid}.lvc i{display:block;height:8px;width:var(--w);background:var(--rose);border-radius:4px}.lvc b{text-align:right;font-variant-numeric:tabular-nums}
+#lf{margin-bottom:34px}#lf label{display:block;font-weight:600;font-size:1.15rem;margin-bottom:8px}#lq{font:inherit;width:100%;padding:14px 16px;border:1.5px solid var(--rose);border-radius:6px;background:#fff}#ln{margin:10px 0}#lo b{display:block}
+@media(max-width:800px){.lvtop{grid-template-columns:minmax(0,1fr);gap:26px}.lvc li{grid-template-columns:10.5rem 1fr 2.4rem}}
+/* lv:end */
+@media(min-width:900px){.site-head .nav ul,.nav ul{gap:4px 15px}.nav a{white-space:nowrap}}
