@@ -17,7 +17,7 @@ HUBS = {"barn-wedding-venues-sussex.html": ("type", "Barn"), "castle-wedding-ven
         "country-house-wedding-venues-sussex.html": ("type", "Country house"), "hotel-wedding-venues-sussex.html": ("type", "Hotel"),
         "unusual-wedding-venues-sussex.html": ("type", "Something different"), "vineyard-wedding-venues-sussex.html": ("type", "Vineyard"),
         "wedding-venues-east-sussex-brighton.html": ("county", "East Sussex"), "wedding-venues-west-sussex.html": ("county", "West Sussex")}
-COLS = [("Guests", "Guests"), ("Ceremony", "Ceremony"), ("Rooms", "Rooms"), ("Exclusive use", "Exclusive use"), ("Finish time", "Finish time")]
+COLS = [("Guests", "Guests"), ("Price guide", "Price guide"), ("Ceremony", "Ceremony"), ("Rooms", "Rooms"), ("Exclusive use", "Exclusive use"), ("Finish time", "Finish time")]
 
 
 def clean_venue(h):
@@ -80,7 +80,7 @@ def run():
         h0 = h = open(p, encoding="utf-8").read()
         h = FAQ_LD.sub("", h)
         title = "Compare every venue" if page == "venues.html" else f"Compare these {len(rs)} venues side by side"
-        sec = (f'<section class="wrap block" id="compare"><h2>{title}</h2><p>Guest numbers, ceremonies, rooms, exclusive use and finish times, '
+        sec = (f'<section class="wrap block" id="compare"><h2>{title}</h2><p>Guest numbers, prices, ceremonies, rooms, exclusive use and finish times, '
                f'as each venue publishes them.</p>{table(rs)}</section>')
         if 'id="compare"' in h:
             h = re.sub(r'<section class="wrap block" id="compare">.*?</section>', lambda m: sec, h, count=1, flags=re.S)

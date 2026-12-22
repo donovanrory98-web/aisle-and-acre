@@ -580,3 +580,6 @@ table.compare td.dash{color:#A898A2}
 #compare{padding-block:clamp(2rem,5vw,3.4rem)}
 #compare .tablewrap{overflow-x:auto;border:1px solid var(--line)}
 @media (max-width:960px){.v-grid{grid-template-columns:minmax(0,1fr)}.v-main,.v-side{min-width:0}}
+
+.tablewrap table.fit{min-width:0;width:100%}.tablewrap table.fit td,.tablewrap table.fit th{white-space:normal}.tablewrap table.fit th[scope=row]{width:7.5rem}
+#right-for-you h3{margin:16px 0 8px}#right-for-you p{margin-top:14px}#which .compare-list+p{margin-top:14px}.prose .tablewrap+p{margin-top:14px}
