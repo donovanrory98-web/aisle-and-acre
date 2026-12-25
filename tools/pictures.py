@@ -1,7 +1,7 @@
 """Puts the map pictures on the pages, gives every page its own share picture and lists them in the sitemap.
 Runs on every deploy after photos.py and before clean_urls.py. The repo keeps the plain pages. Safe to run twice.
 Maps are drawn by tools/maps.py into site/assets/maps and site/assets/share, with their details in data/pictures.json."""
-import html, os, re, sys
+import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from picturelib import *
 S = Site(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "https://www.aisleandacre.co.uk", "Aisle & Acre")
@@ -21,7 +21,23 @@ def cards(t):
     return re.sub(r'<article class="vcard".*?</article>', one, t, flags=re.S)
 
 
+key = lambda tag: (re.search(r"/\.netlify/images\?url=([^&\"]+)", tag) or [None, ""])[1]
+
+
+def known():
+    """What each photograph shows, taken from the venue page it belongs to."""
+    K = {}
+    for s in V:
+        f = S.file("/venues/" + s)
+        x = re.search(r'<figure class="v-art[^"]*">\s*(<img\b[^>]*>)', S.undo(open(f, encoding="utf-8").read())) if f else None
+        if x and key(x.group(1)): a = re.search(r'alt="([^"]+)"', x.group(1)); K[key(x.group(1))] = a.group(1) if a else ""
+    for s, p in json.load(open(os.path.join(S.root, "data/photos.json"), encoding="utf-8")).items():
+        if isinstance(p, dict) and p.get("alt"): K.setdefault(f"/assets/photos/{s}.jpg", esc(p["alt"]))
+    return {k: v for k, v in K.items() if v}
+
+
 def page(u, t):
+    t = re.sub(r'<img\b[^>]*\salt=""[^>]*>', lambda x: x.group(0).replace(' alt=""', f' alt="{KNOWN[key(x.group(0))]}"', 1) if key(x.group(0)) in KNOWN else x.group(0), t)
     m = S.man.get(u); H = text(re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S).group(1)); a = t.find("<main"); pic = alt = None; t = cards(t)
     if not m: return S.head(u, t, "/assets/share/sussex-wedding-venues.jpg", "Map of Sussex wedding venues")
     k = m["kind"]; share = "/" + m["share"]
@@ -40,7 +56,7 @@ def page(u, t):
         t = t[:i] + S.figure(u, m, alt, cap, True, extra=LEG, links=False, wrap=('<div class="wrap">', "</div>")) + t[i:]
     elif k == "group":
         alt = f"Map of Sussex showing {names(m['links'], 5)}"; cap = "Pick a number to open that venue."
-        f = S.figure(u, m, alt, cap, key="Names on this map")
+        f = S.figure(u, m, alt, cap, key="Names on this map") if u not in ("/", "/venues") else ""
         if "-wedding-venues-" in u and not u.startswith("/guides/") or u.startswith("/wedding-venues-"):
             i = t.find("</section>", t.find('<div class="grid">', a)) + len("</section>"); w = f'<!--pic--><section class="wrap block"><h2>Where they are</h2><!--/pic-->{f}<!--pic--></section><!--/pic-->'
             t = t[:i] + w + t[i:]
@@ -57,7 +73,8 @@ def page(u, t):
 
 
 def main():
-    n = 0
+    global KNOWN
+    n = 0; KNOWN = known()
     for loc in re.findall(r"<loc>([^<]+)</loc>", open(os.path.join(S.site, "sitemap.xml"), encoding="utf-8").read()):
         u = re.sub(r"/index$", "/", re.sub(r"\.html$", "", loc.replace(S.base, ""))) or "/"; f = S.file(u)
         if not f: continue

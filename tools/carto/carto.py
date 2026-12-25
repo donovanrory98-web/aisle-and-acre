@@ -385,6 +385,19 @@ class Map:
             if not moved: break
         return P
 
+    def apart(s, pts, R, gap=1.5, rounds=500):
+        """Nudge circles of different sizes until none overlap."""
+        P = [list(p) for p in pts]
+        for _ in range(rounds):
+            moved = False
+            for i in range(len(P)):
+                for j in range(i + 1, len(P)):
+                    dx, dy = P[j][0] - P[i][0], P[j][1] - P[i][1]; d = math.hypot(dx, dy) or .01; m = R[i] + R[j] + gap * s.u
+                    if d < m: q = (m - d) / 2 + .05; P[i][0] -= dx / d * q; P[i][1] -= dy / d * q; P[j][0] += dx / d * q; P[j][1] += dy / d * q; moved = True
+            for i in range(len(P)): P[i][0] = min(max(P[i][0], R[i] + 4), s.W - R[i] - 4); P[i][1] = min(max(P[i][1], R[i] + 4), s.H - R[i] - 4)
+            if not moved: break
+        return [tuple(p) for p in P]
+
     def place_pins(s, items, r=11, numbered=True, fnum=None):
         """items: dicts with lat,lng (or e,nn), n (name), c (colour) and num, both optional. Returns centres as fractions."""
         s.ink(); st = s.st; R = r * s.u
@@ -473,23 +486,15 @@ class Map:
         return s
 
     def title(s, big_, small=None, corner="bl", fbig=None, fsmall=None, sb=27, ss=13.5, reserve_only=False, pad=14, inset=18):
-        """A small plate with the map's name. Call with reserve_only first so labels keep clear."""
-        s.ink(); st = s.st; u = s.u
-        F = font(fbig or st["f_title"], sb * u); f = font(fsmall or st["f_sub"], ss * u)
-        W, H, B = s.size(big_, F); L = (small or "").split("\n") if small else []
-        g = [s.size(t, f) for t in L]
-        w = max([W] + [q[0] for q in g]) + 2 * pad * u
-        lh = ss * 1.38 * u
-        h = H + (9 * u + lh * len(L) - (lh - ss * u) if L else 0) + 2 * pad * u * .92
-        x = inset * u if "l" in corner else s.W - w - inset * u
-        y = inset * u if "t" in corner else s.H - h - inset * u
+        """A small plate with the map's name. Call with reserve_only first so labels keep clear. Both parts may have line breaks."""
+        s.ink(); st = s.st; u = s.u; F = font(fbig or st["f_title"], sb * u); f = font(fsmall or st["f_sub"], ss * u); lb = sb * 1.16 * u; lh = ss * 1.38 * u
+        w, h = s.plate_size(big_, small, sb, ss, pad); x = inset * u if "l" in corner else s.W - w - inset * u; y = inset * u if "t" in corner else s.H - h - inset * u
         if reserve_only:
             s.take((x - 6 * u, y - 6 * u, x + w + 6 * u, y + h + 6 * u)); return s
-        s.panel(x, y, w, h)
-        s.text(x + pad * u, y + pad * u * .92, big_, F, st["title"], box=B)
-        ty = y + pad * u * .92 + H + 9 * u
-        for t, q in zip(L, g):
-            top = s.size("Hx", f)[2][1]; s.text(x + pad * u, ty + q[2][1] - top, t, f, st["sub"]); ty += lh
+        s.panel(x, y, w, h); ty = y + pad * u * .92; ref = s.size("Hx", F)[2][1]
+        for t in big_.split("\n"): s.text(x + pad * u, ty + s.size(t, F)[2][1] - ref, t, F, st["title"]); ty += lb
+        ty += 14 * u - (lb - s.size("Hx", F)[1]); top = s.size("Hx", f)[2][1]
+        for t in (small or "").split("\n") if small else []: s.text(x + pad * u, ty + s.size(t, f)[2][1] - top, t, f, st["sub"]); ty += lh
         return s
 
     def best_corner(s, w, h, prefer=("bl", "tl", "tr", "br"), inset=18):
@@ -503,10 +508,9 @@ class Map:
         return best[2]
 
     def plate_size(s, big_, small=None, sb=27, ss=13.5, pad=14):
-        st = s.st; u = s.u; F = font(st["f_title"], sb * u); f = font(st["f_sub"], ss * u)
-        L = (small or "").split("\n") if small else []
-        w = max([s.size(big_, F)[0]] + [s.size(t, f)[0] for t in L]) + 2 * pad * u
-        return w, s.size(big_, F)[1] + (9 * u + ss * 1.38 * u * len(L) if L else 0) + 2 * pad * u * .92
+        st = s.st; u = s.u; F = font(st["f_title"], sb * u); f = font(st["f_sub"], ss * u); B = big_.split("\n"); L = (small or "").split("\n") if small else []
+        w = max([s.size(t, F)[0] for t in B] + [s.size(t, f)[0] for t in L]) + 2 * pad * u
+        return w, s.size("Hx", F)[1] + (len(B) - 1) * sb * 1.16 * u + (11 * u + ss * 1.38 * u * len(L) if L else 0) + 2 * pad * u * .92
 
     def scalebar(s, corner="br", inset=20, reserve_only=False, size=10.5):
         s.ink(); u = s.u; st = s.st
