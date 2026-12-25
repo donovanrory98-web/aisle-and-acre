@@ -1,0 +1,210 @@
+{
+"kingscote-estate": {
+"n": "Kingscote Estate",
+"type": "vineyard",
+"area": "west-sussex",
+"where": "near East Grinstead",
+"e": 537900,
+"nn": 132692
+},
+"wadhurst-castle": {
+"n": "Wadhurst Castle",
+"type": "castle",
+"area": "east-sussex",
+"where": "Wadhurst",
+"e": 564852,
+"nn": 130658
+},
+"south-lodge": {
+"n": "South Lodge",
+"type": "hotel",
+"area": "west-sussex",
+"where": "Lower Beeding, near Horsham",
+"e": 521874,
+"nn": 125514
+},
+"leonardslee-gardens-house": {
+"n": "Leonardslee Gardens House",
+"type": "vineyard",
+"area": "west-sussex",
+"where": "Lower Beeding, near Horsham",
+"e": 522098,
+"nn": 124173
+},
+"bolney-wine-estate": {
+"n": "Bolney Wine Estate",
+"type": "vineyard",
+"area": "west-sussex",
+"where": "Bolney, near Haywards Heath",
+"e": 526324,
+"nn": 121748
+},
+"cowdray": {
+"n": "Cowdray",
+"type": "house",
+"area": "west-sussex",
+"where": "Midhurst",
+"e": 489041,
+"nn": 119561
+},
+"buxted-park": {
+"n": "Buxted Park",
+"type": "house",
+"area": "east-sussex",
+"where": "Buxted, near Uckfield",
+"e": 549543,
+"nn": 121740
+},
+"fitzleroi-barn": {
+"n": "Fitzleroi Barn",
+"type": "barn",
+"area": "west-sussex",
+"where": "Fittleworth, near Pulborough",
+"e": 500939,
+"nn": 117275
+},
+"east-sussex-national": {
+"n": "East Sussex National",
+"type": "hotel",
+"area": "east-sussex",
+"where": "Little Horsted, near Uckfield",
+"e": 548218,
+"nn": 118137
+},
+"haylands-barn": {
+"n": "Haylands Barn",
+"type": "barn",
+"area": "west-sussex",
+"where": "Graffham, near Petworth",
+"e": 493983,
+"nn": 115613
+},
+"horsted-place": {
+"n": "Horsted Place",
+"type": "hotel",
+"area": "east-sussex",
+"where": "Little Horsted, near Uckfield",
+"e": 547306,
+"nn": 117574
+},
+"southlands-barn": {
+"n": "Southlands Barn",
+"type": "barn",
+"area": "west-sussex",
+"where": "near Pulborough",
+"e": 506295,
+"nn": 115640
+},
+"plumpton-racecourse": {
+"n": "Plumpton Racecourse",
+"type": "different",
+"area": "east-sussex",
+"where": "Plumpton, near Lewes",
+"e": 536545,
+"nn": 115219
+},
+"bignor-park": {
+"n": "Bignor Park",
+"type": "house",
+"area": "west-sussex",
+"where": "Pulborough",
+"e": 498210,
+"nn": 113202
+},
+"amberley-castle": {
+"n": "Amberley Castle",
+"type": "castle",
+"area": "west-sussex",
+"where": "Amberley, near Arundel",
+"e": 502938,
+"nn": 111743
+},
+"gote-barn": {
+"n": "Gote Barn",
+"type": "barn",
+"area": "east-sussex",
+"where": "Ringmer, near Lewes",
+"e": 545005,
+"nn": 112156
+},
+"devils-dyke-farm": {
+"n": "Devil's Dyke Farm",
+"type": "different",
+"area": "east-sussex",
+"where": "on the Downs above Brighton",
+"e": 526012,
+"nn": 110275
+},
+"pelham-house": {
+"n": "Pelham House",
+"type": "hotel",
+"area": "east-sussex",
+"where": "Lewes",
+"e": 541493,
+"nn": 109602
+},
+"herstmonceux-castle": {
+"n": "Herstmonceux Castle",
+"type": "castle",
+"area": "east-sussex",
+"where": "near Hailsham",
+"e": 564572,
+"nn": 110429
+},
+"michelham-priory": {
+"n": "Michelham Priory",
+"type": "castle",
+"area": "east-sussex",
+"where": "Upper Dicker, near Hailsham",
+"e": 555924,
+"nn": 108794
+},
+"long-furlong-barn": {
+"n": "Long Furlong Barn",
+"type": "barn",
+"area": "west-sussex",
+"where": "Clapham, near Worthing",
+"e": 509781,
+"nn": 106733
+},
+"selden-barns": {
+"n": "Selden Barns",
+"type": "barn",
+"area": "west-sussex",
+"where": "Patching, between Worthing and Arundel",
+"e": 508366,
+"nn": 105727
+},
+"firle-place": {
+"n": "Firle Place",
+"type": "house",
+"area": "east-sussex",
+"where": "Firle, near Lewes",
+"e": 546920,
+"nn": 107346
+},
+"harbour-hotel-brighton": {
+"n": "Harbour Hotel Brighton",
+"type": "hotel",
+"area": "east-sussex",
+"where": "Brighton seafront",
+"e": 530267,
+"nn": 103786
+},
+"southend-barns": {
+"n": "Southend Barns",
+"type": "barn",
+"area": "west-sussex",
+"where": "Donnington, Chichester",
+"e": 484891,
+"nn": 101135
+},
+"rathfinny-wine-estate": {
+"n": "Rathfinny Wine Estate",
+"type": "vineyard",
+"area": "east-sussex",
+"where": "Alfriston",
+"e": 551021,
+"nn": 102010
+}
+}
